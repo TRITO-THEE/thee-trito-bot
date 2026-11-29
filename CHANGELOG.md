@@ -2,6 +2,17 @@
 
 All notable changes to **thee_trito bot** will be documented in this file.
 
+## [1.9.0] - 2026-11-29
+
+### Added
+- **Universal Excel 2010–Microsoft 365 COM Compatibility (`com_compat`)**: Added version detection across Excel 2010 (`14.0` MDI), Excel 2013 (`15.0` SDI), Excel 2016/2019 (`.formula` fallback), and Microsoft 365 (`.formula2`), explicit numeric Win32 COM constants (`Version=4` PivotCaches, `Shapes.AddChart`, `-4163` Paste Values), and universal Excel 2010–365 formula compatibility validation.
+- **7-Stage Institutional Data Cleaning Pipeline + 3 Built-In Dirty Datasets**: Added **Data Cleaning Pipeline (7 Stages)** mode (`--excel-clean` CLI + Studio switcher) with `dirty_ecommerce_orders`, `dirty_bank_transactions`, and `dirty_clinic_survey_records`, automated `Raw_Import` preservation, live `COUNTIF` + `RemoveDuplicates`, `=PROPER(TRIM(CLEAN(SUBSTITUTE(...,CHAR(160)," "))))` + Paste Values, parenthesized negative standardization, Conditional Formatting, and `Analytics_Dashboard` KPIs, charts & optional PivotTable (plus Headless `openpyxl` parity).
+- **Flagship 10-Sheet Enterprise 3-Statement & DCF Valuation Model (`enterprise_3statement_dcf_master`)**: Added an institutional 10-sheet Wall Street model (2,262 cells, 1,514 Excel 2010–365 formulas, balanced `2024A–2029E` 3-statement integration, 5×5 WACC × Terminal Growth sensitivity matrix, 15 ratios, and 4 native charts) for multi-hour human-paced sessions.
+- **Human Analyst Mode & Safe Physical Mouse Glide**: Added `Ctrl+T` tables, `Ctrl+D` fill-down, `Alt+=` AutoSum, `Ctrl+B`/`Ctrl+Shift+$`/`Ctrl+Shift+%` formatting shortcuts, WPM-scaled inter-cell/analyst pauses (`15`–`60 WPM` driven by `CodeTyper`), and **Move Physical Mouse Over Cells** toggle (`excel_move_physical_mouse`) with strict window & screen-edge failsafe bounds.
+
+### Improved
+- **Live Excel Human WPM & Pause Pacing**: Fixed `ExcelWorker`, `ExcelRunner`, and `ExcelDataCleaningPipeline` so `15`–`60 WPM` speed selection, flow waves, and `Analytics_Dashboard` cell-by-cell typing match your selected human typing pace consistently.
+
 ## [1.8.0] - 2026-11-28
 
 ### Added
