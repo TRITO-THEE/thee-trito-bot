@@ -13,14 +13,14 @@ Windows desktop auto-coding and spreadsheet automation bot for natural human-pac
 
 | Asset | Version | Size | Download |
 |---|---|---|---|
-| `thee_trito_bot_Setup.exe` | **v2.0.0** | 69.08 MB | [**Download Windows Setup Wizard**](https://github.com/TRITO-THEE/thee-trito-bot/releases/download/v2.0.0/thee_trito_bot_Setup.exe) |
+| `thee_trito_bot_Setup.exe` | **v2.1.0** | 85.65 MB | [**Download Windows Setup Wizard**](https://github.com/TRITO-THEE/thee-trito-bot/releases/download/v2.1.0/thee_trito_bot_Setup.exe) |
 
 ### Integrity Verification (SHA-256)
 Verify downloaded installer integrity in PowerShell before running:
 ```powershell
 Get-FileHash .\thee_trito_bot_Setup.exe -Algorithm SHA256
 # Expected SHA-256:
-# e68dd064f02cbf7435127520aac7ef58929e0535e995ef31799dbe9c132ad90c
+# 466a944b2bb499bd1ea2a336df36eeb658795a1789952f478f0c95e9386225e8
 ```
 
 ---
