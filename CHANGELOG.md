@@ -2,6 +2,8 @@
 
 All notable changes to **thee_trito bot** will be documented in this file.
 
+## v2.1.2 — Maintenance & stability release
+
 ## v2.1.1 — Maintenance & stability release
 
 ## v2.1.0 — Maintenance & stability release
